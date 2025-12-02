@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es6"
+  },
+
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.5"
+  },
+  "include": [
+    "*.js",
+    "**/*.js",
+    "c:\\Users\\Cinnamorroll\\.vscode\\extensions\\samplavigne.p5-vscode-1.2.16\\p5types\\global.d.ts"
+  ]
+}

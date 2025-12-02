@@ -1,0 +1,96 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.canvas-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  touch-action: none; /* Mencegah scroll saat sentuh canvas */
+}
+
+/* Canvas utama */
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  image-rendering: pixelated; /* Opsional: untuk retro/grafis pixel */
+  image-rendering: crisp-edges; /* Alternatif untuk ketajaman */
+}
+
+/* Pastikan canvas mengisi container dengan benar */
+canvas.responsive {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* atau cover, contain, fill */
+}
+
+/* Tampilkan pesan jika masih portrait */
+#portrait-warning {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+#portrait-warning p {
+  font-size: 18px;
+  max-width: 80%;
+}
+
+#portrait-warning img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+/* Sembunyikan saat landscape */
+.landscape #portrait-warning {
+  display: none;
+}
+
+#portrait-warning {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 20px;
+}
+#portrait-warning img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+.landscape #portrait-warning {
+  display: none;
+}
+#portrait-warning p {
+  font-size: 18px;
+  max-width: 80%;
+}
